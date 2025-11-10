@@ -1,0 +1,23 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: 0;
+    border: 0;
+    
+}
+.container{
+    margin-top: 10px;
+margin-left: 10px;
+margin-right: 10px;
+margin-bottom: 10px;
+padding-top: 5px;
+padding-left: 3px;
+padding-right: 2px;
+padding-bottom: 2px;
+border: 10px solid white;
+}
+#class{
+    background-color: green;
+    text-shadow: none;
+    
+}
